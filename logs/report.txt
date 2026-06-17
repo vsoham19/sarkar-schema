@@ -1,0 +1,20 @@
+==================================================
+GOVERNMENT SCHEME INGESTION PIPELINE VALIDATION REPORT
+==================================================
+Total Schemes Downloaded:  5
+Total Documents Created:   81
+Failed Downloads:          0
+Duplicate Slugs:           0
+
+Dataset Sizes:
+  - Processed Dataset:     0.06 MB
+  - Vector-Ready Dataset:  0.08 MB
+
+Missing Fields Summary (Schemes missing content):
+  - Description:           0
+  - Benefits:              1
+  - Eligibility:           0
+  - Documents Required:     2
+  - Application Process:   1
+  - FAQs:                  0
+==================================================

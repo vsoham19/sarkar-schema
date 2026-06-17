@@ -1,0 +1,829 @@
+{
+  "slug": "sss",
+  "details": {
+    "status": "Success",
+    "statusCode": 200,
+    "errorDescription": "",
+    "error": "{}",
+    "data": {
+      "_id": "6421357070f79b6aa73e7a08",
+      "en": {
+        "basicDetails": {
+          "schemeOpenDate": "2005-01-01",
+          "schemeCloseDate": null,
+          "state": {
+            "value": 29,
+            "label": "Karnataka"
+          },
+          "nodalMinistryName": null,
+          "nodalDepartmentName": {
+            "value": 3000027,
+            "label": "Minorities Welfare Department"
+          },
+          "otherMinistryName": null,
+          "otherDepartmentNames": null,
+          "targetBeneficiaries": [
+            {
+              "value": "individual",
+              "label": "Individual"
+            }
+          ],
+          "schemeSubCategory": [
+            {
+              "value": "Loan",
+              "label": "Loan"
+            }
+          ],
+          "dbtScheme": true,
+          "implementingAgency": "Karnataka Minorities Development Corporation Limited",
+          "tags": [
+            "Artisans",
+            "Loan",
+            "Minority",
+            "Karnataka",
+            "Government Scheme For Minorities"
+          ],
+          "schemeName": "Shrama Shakthi Scheme",
+          "schemeShortTitle": "SSS",
+          "level": {
+            "value": "state",
+            "label": "State"
+          },
+          "schemeCategory": [
+            {
+              "value": "628ce733d6d1a3bde4685278",
+              "label": "Business & Entrepreneurship"
+            }
+          ],
+          "schemeFor": "Individual"
+        },
+        "schemeContent": {
+          "references": [
+            {
+              "title": "Shrama Shakthi Scheme Description",
+              "url": "https://kmdc.karnataka.gov.in/22/shrama-shakthi/en"
+            },
+            {
+              "title": "Karnataka Minority Development Official Website",
+              "url": "https://kmdc.karnataka.gov.in/en"
+            },
+            {
+              "title": "Shrama Shakthi Scheme Report",
+              "url": "https://kmea.karnataka.gov.in/storage/pdf-files/Reports%20and%20other%20docs/SHRAMA%20SHAKTHI%20YOJANA%20report.pdf"
+            }
+          ],
+          "schemeImageUrl": "https://kmdc.karnataka.gov.in/22/shrama-shakthi/en",
+          "briefDescription": "Under the Shrama Shakthi Loan scheme, religious minority community entrepreneurs will be trained in artistic and technical skills and will be provided a loan of ₹50,000/- with a 4% rate of interest, to be paid in 36 installments.",
+          "detailedDescription": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Under this scheme, religious minority community entrepreneurs will be trained in artistic and technical skills and provided a loan of ₹50,000/- with a 4% rate of interest, to be paid in 36 installments."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "If the beneficiary repays 50% of the loan within 36 months, the remaining 50% of the loan would be considered a back-end subsidy.  "
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "If the beneficiary fails to repay the loan within 36 months, 50% of the backend subsidy will be considered as a loan."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The beneficiaries will be selected by a Selection Panel."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The Selection Panel which selects the beneficiary consists of "
+                }
+              ]
+            },
+            {
+              "type": "ul_list",
+              "children": [
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Concerned Deputy Commissioner of the District – Chairman"
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Chief Executive Officer of the Zilla Panchayat – Vice-Chairman"
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Lead Bank Manager of the concerned District – Member"
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Concerned District Regional Transport Officer – Member"
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "District Officer of the concerned District, Department of Minority Welfare- Member"
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "District Manager of KMDC in the concerned district - Member Secretary"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The following are the eligibility criteria for this scheme:"
+                }
+              ]
+            },
+            {
+              "type": "ul_list",
+              "children": [
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "The age limit of the applicant should be between 18 and 55 years."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "The applicant must be a permanent resident of the State."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Applicants must belong to State Religious Minority Community."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Family income from all sources should be within ₹3.50 lakh per annum."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "An applicant or his/her family members should not have availed benefits under any other scheme (Excluding the Arivu Scheme) of the KMDCL in the last 5 years."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "No member of the applicant's family should be an employee of the State/Central/ Government Public Sector Units."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "The applicant shall not be a loan defaulter in KMDC."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The application process has 2 parts, first it has to be done online and then the application further proceeds through offline channel. "
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Step 01: First go to the official website, and fill out the application form."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Step 02:Print the application form."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Step 03:Submit this application form along with other relevant documents to the Selection Panel of your concerned district."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Step 04: After the approval of the Selection Panel, Subsidy will be transferred to your bank account."
+                }
+              ]
+            }
+          ],
+          "benefitTypes": {
+            "id": 3,
+            "value": "composite",
+            "label": "Composite"
+          },
+          "benefits": [
+            {
+              "type": "ol_list",
+              "children": [
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Under this scheme, a loan of ₹50,000 will be given to persons belonging to religious minority communities."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Under this scheme, religious minority community entrepreneurs will be trained in artistic and technical skills."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ],
+          "exclusions": [
+            {
+              "type": "ol_list",
+              "children": [
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "No member of the applicant's family should be an employee of the State/Central/ Government Public Sector Units."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "The applicant shall not be a loan defaulter in KMDC."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ],
+          "detailedDescription_md": "Under this scheme, religious minority community entrepreneurs will be trained in artistic and technical skills and provided a loan of ₹50,000/- with a 4% rate of interest, to be paid in 36 installments.\n<br>\n\nIf the beneficiary repays 50% of the loan within 36 months, the remaining 50% of the loan would be considered a back-end subsidy.  \n<br>\n\nIf the beneficiary fails to repay the loan within 36 months, 50% of the backend subsidy will be considered as a loan.\n<br>\n\nThe beneficiaries will be selected by a Selection Panel.\nThe Selection Panel which selects the beneficiary consists of \n\n- Concerned Deputy Commissioner of the District – Chairman\n- Chief Executive Officer of the Zilla Panchayat – Vice-Chairman\n- Lead Bank Manager of the concerned District – Member\n- Concerned District Regional Transport Officer – Member\n- District Officer of the concerned District, Department of Minority Welfare- Member\n- District Manager of KMDC in the concerned district - Member Secretary\n\n<br>\n\nThe following are the eligibility criteria for this scheme:\n\n- The age limit of the applicant should be between 18 and 55 years.\n- The applicant must be a permanent resident of the State.\n- Applicants must belong to State Religious Minority Community.\n- Family income from all sources should be within ₹3.50 lakh per annum.\n- An applicant or his/her family members should not have availed benefits under any other scheme (Excluding the Arivu Scheme) of the KMDCL in the last 5 years.\n- No member of the applicant&#39;s family should be an employee of the State/Central/ Government Public Sector Units.\n- The applicant shall not be a loan defaulter in KMDC.\n\n<br>\n\nThe application process has 2 parts, first it has to be done online and then the application further proceeds through offline channel. \nStep 01: First go to the official website, and fill out the application form.\nStep 02:Print the application form.\nStep 03:Submit this application form along with other relevant documents to the Selection Panel of your concerned district.\nStep 04: After the approval of the Selection Panel, Subsidy will be transferred to your bank account.\n"
+        },
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "url": "https://kmdconline.karnataka.gov.in/Portal/home",
+            "process": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Step 01: First go to the official website, and fill out the application form."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Step 02:Print the application form."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Step 03:Submit this application form along with other relevant documents to the Selection Panel of your concerned district."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Step 04: After the approval of the Selection Panel, Subsidy will be transferred to your bank account."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "schemeDefinitions": [
+          {
+            "name": "State Religious Minority Community",
+            "definition": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "As per Minority Welfare Department, Karnataka, people belonging to Muslim, Christian, Sikh, Buddhist, and Jain communities come under the State Religious Minority Community."
+                  }
+                ]
+              }
+            ],
+            "source": "https://dom.karnataka.gov.in/vijayapura/public/page/ABOUT+US/Introduction/en "
+          }
+        ],
+        "eligibilityCriteria": {
+          "eligibilityDescription_md": "\n1. The age limit of the applicant should be between 18 and 55 years.\n1. The applicant must be a permanent resident of the State.\n1. Applicants must belong to State Religious Minority Community.\n1. Family income from all sources should be within Rs. 3.50 lakh per annum.\n1. An applicant or his/her family members should not have availed benefits under any other scheme (Excluding the Arivu Scheme) of the KMDCL in the last 5 years.\n\n<br>\n\n<br>\n\n",
+          "eligibilityDescription": [
+            {
+              "type": "ol_list",
+              "children": [
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "The age limit of the applicant should be between 18 and 55 years."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "The applicant must be a permanent resident of the State."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Applicants must belong to State Religious Minority Community."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "Family income from all sources should be within Rs. 3.50 lakh per annum."
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "children": [
+                    {
+                      "text": "An applicant or his/her family members should not have availed benefits under any other scheme (Excluding the Arivu Scheme) of the KMDCL in the last 5 years."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "slug": "sss"
+    }
+  },
+  "documents": {
+    "status": "Success",
+    "statusCode": 200,
+    "errorDescription": "",
+    "error": "{}",
+    "data": {
+      "_id": "642135b08ef5237c32a6ba22",
+      "en": {
+        "documents_required": [
+          {
+            "type": "ol_list",
+            "children": [
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Print out of the completely filled online application form"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Beneficiary's latest 2 passport size photos"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Caste and income certificate"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Copy of the Aadhaar card"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Project report of the business"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Copy of the Bank Passbook"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Self-Declaration Form"
+                  }
+                ]
+              },
+              {
+                "type": "list_item",
+                "children": [
+                  {
+                    "text": "Self-Declaration Form from Surety"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": ""
+              }
+            ]
+          }
+        ]
+      },
+      "schemeId": "6421357070f79b6aa73e7a08"
+    }
+  },
+  "faqs": {
+    "status": "Success",
+    "statusCode": 200,
+    "errorDescription": "",
+    "error": "{}",
+    "data": {
+      "_id": "64213a0b9473e4658dfc9efb",
+      "en": {
+        "faqs": [
+          {
+            "question": "Who will get the benefits under Shrama Shakthi Scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "People belonging to State Religious Minority Community of Karnataka will be able to get the benefits from this scheme."
+                  }
+                ]
+              }
+            ],
+            "answer_md": "People belonging to State Religious Minority Community of Karnataka will be able to get the benefits from this scheme.\n"
+          },
+          {
+            "question": "What is the amount of Loan money that a person can get under this scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Under this scheme, a loan of ₹50,000 will be given to persons belonging to religious minority communities."
+                  }
+                ]
+              }
+            ],
+            "answer_md": "Under this scheme, a loan of [?]50,000 will be given to persons belonging to religious minority communities.\n"
+          },
+          {
+            "question": "Is there any provision for training under this scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Yes, training will be given to religious minority community entrepreneurs."
+                  }
+                ]
+              }
+            ],
+            "answer_md": "Yes, training will be given to religious minority community entrepreneurs.\n"
+          },
+          {
+            "question": "What type of training will be given under this scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Training will be given to beneficiaries for enhancing their artistic and technical skills."
+                  }
+                ]
+              }
+            ],
+            "answer_md": "Training will be given to beneficiaries for enhancing their artistic and technical skills.\n"
+          },
+          {
+            "question": "What is the rate of interest on the loan given?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "The rate of interest will be 4% for the loan amount."
+                  }
+                ]
+              }
+            ],
+            "answer_md": "The rate of interest will be 4% for the loan amount.\n"
+          },
+          {
+            "question": "Who should apply for this scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Only residents of Karnataka State who belong to religious minority community are eligible to apply for this scheme."
+                  }
+                ]
+              }
+            ],
+            "answer_md": "Only residents of Karnataka State who belong to religious minority community are eligible to apply for this scheme.\n"
+          },
+          {
+            "question": "What is the age limit required to apply for this scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "The age limit should be between 18 to 55 years."
+                  }
+                ]
+              }
+            ],
+            "answer_md": "The age limit should be between 18 to 55 years.\n"
+          },
+          {
+            "question": "What should be the annual family income of the applicant?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "It should be below or equal to ₹3,50,000/-"
+                  }
+                ]
+              }
+            ],
+            "answer_md": "It should be below or equal to [?]3,50,000/-\n"
+          },
+          {
+            "question": "Can government employees apply to get benefits from this scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "No, A person whose family member is an employee of the State/Central/ Government Public Sector Units.\n"
+                  }
+                ]
+              }
+            ],
+            "answer_md": "No, A person whose family member is an employee of the State/Central/ Government Public Sector Units.\n\n"
+          },
+          {
+            "question": "What is the application process for this scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Under this scheme, first step is to fill the online application, and after submission, the print out of this application is to be submitted to the Selection Panel of your concerned district along with other documents.\n"
+                  }
+                ]
+              }
+            ],
+            "answer_md": "Under this scheme, first step is to fill the online application, and after submission, the print out of this application is to be submitted to the Selection Panel of your concerned district along with other documents.\n\n"
+          },
+          {
+            "question": "What documents are required to apply under this scheme?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "The print out of online application form along with Beneficiary's latest 2 passport size photos, Caste and income certificate, Copy of Aadhaar card,  Project report of the business, Copy of Bank Passbook, Self-Declaration Form, Self-Declaration Form from Surety will be submitted to the selection panel.\n"
+                  }
+                ]
+              }
+            ],
+            "answer_md": "The print out of online application form along with Beneficiary's latest 2 passport size photos, Caste and income certificate, Copy of Aadhaar card,  Project report of the business, Copy of Bank Passbook, Self-Declaration Form, Self-Declaration Form from Surety will be submitted to the selection panel.\n\n"
+          },
+          {
+            "question": "From where can I get Self- Declaration Form, Self- Declaration Form from Surety, and Caste Certificate?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "The links to download these documents are as follows –\nSelf- Declaration Form - https://kmdconline.karnataka.gov.in/API/ProjectFiles/DocumentTypes/Self-Declaration-Applicant1.pdf\nSelf- Declaration Form from Surety - https://kmdconline.karnataka.gov.in/API/ProjectFiles/DocumentTypes/Self-Declaration-Surety1.pdf\nCaste Certificate – https://sevasindhu.karnataka.gov.in/Category/Caste%20Certificate.html"
+                  }
+                ]
+              }
+            ],
+            "answer_md": "The links to download these documents are as follows -\nSelf- Declaration Form - https://kmdconline.karnataka.gov.in/API/ProjectFiles/DocumentTypes/Self-Declaration-Applicant1.pdf\nSelf- Declaration Form from Surety - https://kmdconline.karnataka.gov.in/API/ProjectFiles/DocumentTypes/Self-Declaration-Surety1.pdf\nCaste Certificate - https://sevasindhu.karnataka.gov.in/Category/Caste%20Certificate.html\n"
+          }
+        ]
+      },
+      "schemeId": "6421357070f79b6aa73e7a08"
+    }
+  }
+}

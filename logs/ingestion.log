@@ -1,0 +1,199 @@
+2026-06-17 17:38:04,222 - INFO - Starting Catalog Downloader (Phase 1)
+2026-06-17 17:38:04,223 - INFO - Fetching first batch to retrieve total scheme count...
+2026-06-17 17:38:04,806 - INFO - Total government schemes available: 4720
+2026-06-17 17:38:04,806 - INFO - Fetching schemes from=0 size=100...
+2026-06-17 17:38:05,489 - INFO - Fetching schemes from=100 size=100...
+2026-06-17 17:38:06,197 - WARNING - Duplicate slug detected in catalog: yspncp
+2026-06-17 17:38:06,197 - WARNING - Duplicate slug detected in catalog: doci
+2026-06-17 17:38:06,197 - INFO - Fetching schemes from=200 size=100...
+2026-06-17 17:38:06,900 - INFO - Fetching schemes from=300 size=100...
+2026-06-17 17:38:07,533 - INFO - Fetching schemes from=400 size=100...
+2026-06-17 17:38:08,613 - WARNING - Duplicate slug detected in catalog: ssbs
+2026-06-17 17:38:08,614 - WARNING - Duplicate slug detected in catalog: tcsc
+2026-06-17 17:38:08,614 - INFO - Fetching schemes from=500 size=100...
+2026-06-17 17:38:09,800 - WARNING - Duplicate slug detected in catalog: sbbs
+2026-06-17 17:38:09,800 - WARNING - Duplicate slug detected in catalog: hcpp
+2026-06-17 17:38:09,800 - INFO - Fetching schemes from=600 size=100...
+2026-06-17 17:38:10,765 - INFO - Fetching schemes from=700 size=100...
+2026-06-17 17:38:12,013 - INFO - Fetching schemes from=800 size=100...
+2026-06-17 17:38:13,074 - INFO - Fetching schemes from=900 size=100...
+2026-06-17 17:38:13,798 - INFO - Fetching schemes from=1000 size=100...
+2026-06-17 17:38:14,459 - INFO - Fetching schemes from=1100 size=100...
+2026-06-17 17:38:15,173 - INFO - Fetching schemes from=1200 size=100...
+2026-06-17 17:38:16,216 - WARNING - Duplicate slug detected in catalog: pmmsyebtmfvguj
+2026-06-17 17:38:16,216 - WARNING - Duplicate slug detected in catalog: pmstgc
+2026-06-17 17:38:16,217 - INFO - Fetching schemes from=1300 size=100...
+2026-06-17 17:38:17,214 - WARNING - Duplicate slug detected in catalog: tufs
+2026-06-17 17:38:17,214 - INFO - Fetching schemes from=1400 size=100...
+2026-06-17 17:38:18,126 - INFO - Fetching schemes from=1500 size=100...
+2026-06-17 17:38:19,033 - WARNING - Duplicate slug detected in catalog: pmssc
+2026-06-17 17:38:19,033 - WARNING - Duplicate slug detected in catalog: bbs
+2026-06-17 17:38:19,034 - INFO - Fetching schemes from=1600 size=100...
+2026-06-17 17:38:19,669 - WARNING - Duplicate slug detected in catalog: iflcbocwwb
+2026-06-17 17:38:19,669 - WARNING - Duplicate slug detected in catalog: a-pudu
+2026-06-17 17:38:19,669 - WARNING - Duplicate slug detected in catalog: aavy
+2026-06-17 17:38:19,669 - INFO - Fetching schemes from=1700 size=100...
+2026-06-17 17:38:20,335 - WARNING - Duplicate slug detected in catalog: pshbocwwb
+2026-06-17 17:38:20,335 - INFO - Fetching schemes from=1800 size=100...
+2026-06-17 17:38:21,016 - WARNING - Duplicate slug detected in catalog: mmuyb
+2026-06-17 17:38:21,016 - WARNING - Duplicate slug detected in catalog: fchdnnasnc
+2026-06-17 17:38:21,016 - WARNING - Duplicate slug detected in catalog: glpsc1
+2026-06-17 17:38:21,017 - INFO - Fetching schemes from=1900 size=100...
+2026-06-17 17:38:21,746 - INFO - Fetching schemes from=2000 size=100...
+2026-06-17 17:38:22,354 - WARNING - Duplicate slug detected in catalog: awwfu
+2026-06-17 17:38:22,354 - WARNING - Duplicate slug detected in catalog: fbpuk
+2026-06-17 17:38:22,354 - INFO - Fetching schemes from=2100 size=100...
+2026-06-17 17:38:23,183 - INFO - Fetching schemes from=2200 size=100...
+2026-06-17 17:38:23,880 - INFO - Fetching schemes from=2300 size=100...
+2026-06-17 17:38:24,545 - WARNING - Duplicate slug detected in catalog: pccengaes
+2026-06-17 17:38:24,545 - WARNING - Duplicate slug detected in catalog: tcptc
+2026-06-17 17:38:24,545 - WARNING - Duplicate slug detected in catalog: dvsmfmfc
+2026-06-17 17:38:24,545 - INFO - Fetching schemes from=2400 size=100...
+2026-06-17 17:38:25,211 - WARNING - Duplicate slug detected in catalog: sstsc
+2026-06-17 17:38:25,211 - WARNING - Duplicate slug detected in catalog: fp
+2026-06-17 17:38:25,211 - INFO - Fetching schemes from=2500 size=100...
+2026-06-17 17:38:25,957 - INFO - Fetching schemes from=2600 size=100...
+2026-06-17 17:38:26,558 - WARNING - Duplicate slug detected in catalog: ppnich-icdc
+2026-06-17 17:38:26,559 - WARNING - Duplicate slug detected in catalog: fssg
+2026-06-17 17:38:26,559 - WARNING - Duplicate slug detected in catalog: rtay-osdp
+2026-06-17 17:38:26,559 - INFO - Fetching schemes from=2700 size=100...
+2026-06-17 17:38:27,235 - INFO - Fetching schemes from=2800 size=100...
+2026-06-17 17:38:27,938 - WARNING - Duplicate slug detected in catalog: esspulodd
+2026-06-17 17:38:27,938 - WARNING - Duplicate slug detected in catalog: wise-scope-fellowship
+2026-06-17 17:38:27,938 - INFO - Fetching schemes from=2900 size=100...
+2026-06-17 17:38:28,607 - WARNING - Duplicate slug detected in catalog: asdtpwff
+2026-06-17 17:38:28,607 - WARNING - Duplicate slug detected in catalog: ksy
+2026-06-17 17:38:28,607 - INFO - Fetching schemes from=3000 size=100...
+2026-06-17 17:38:29,235 - INFO - Fetching schemes from=3100 size=100...
+2026-06-17 17:38:29,950 - INFO - Fetching schemes from=3200 size=100...
+2026-06-17 17:38:30,652 - WARNING - Duplicate slug detected in catalog: mssg
+2026-06-17 17:38:30,653 - INFO - Fetching schemes from=3300 size=100...
+2026-06-17 17:38:31,309 - INFO - Fetching schemes from=3400 size=100...
+2026-06-17 17:38:31,987 - INFO - Fetching schemes from=3500 size=100...
+2026-06-17 17:38:32,787 - INFO - Fetching schemes from=3600 size=100...
+2026-06-17 17:38:33,550 - INFO - Fetching schemes from=3700 size=100...
+2026-06-17 17:38:34,184 - INFO - Fetching schemes from=3800 size=100...
+2026-06-17 17:38:34,825 - INFO - Fetching schemes from=3900 size=100...
+2026-06-17 17:38:35,498 - INFO - Fetching schemes from=4000 size=100...
+2026-06-17 17:38:36,243 - INFO - Fetching schemes from=4100 size=100...
+2026-06-17 17:38:36,882 - WARNING - Duplicate slug detected in catalog: iss-goa
+2026-06-17 17:38:36,882 - WARNING - Duplicate slug detected in catalog: intss
+2026-06-17 17:38:36,882 - INFO - Fetching schemes from=4200 size=100...
+2026-06-17 17:38:37,545 - INFO - Fetching schemes from=4300 size=100...
+2026-06-17 17:38:38,285 - WARNING - Duplicate slug detected in catalog: asekkmbmtsny
+2026-06-17 17:38:38,285 - INFO - Fetching schemes from=4400 size=100...
+2026-06-17 17:38:38,975 - INFO - Fetching schemes from=4500 size=100...
+2026-06-17 17:38:39,625 - INFO - Fetching schemes from=4600 size=100...
+2026-06-17 17:38:40,285 - WARNING - Duplicate slug detected in catalog: bauuyapcc
+2026-06-17 17:38:40,285 - INFO - Fetching schemes from=4700 size=100...
+2026-06-17 17:38:40,937 - WARNING - Duplicate slug detected in catalog: mmmsyh
+2026-06-17 17:38:40,937 - INFO - Successfully fetched 4720 unique scheme catalog items.
+2026-06-17 17:38:40,938 - WARNING - Total duplicate slugs found: 38. Duplicates: ['yspncp', 'doci', 'ssbs', 'tcsc', 'sbbs', 'hcpp', 'pmmsyebtmfvguj', 'pmstgc', 'tufs', 'pmssc', 'bbs', 'iflcbocwwb', 'a-pudu', 'aavy', 'pshbocwwb', 'mmuyb', 'fchdnnasnc', 'glpsc1', 'awwfu', 'fbpuk', 'pccengaes', 'tcptc', 'dvsmfmfc', 'sstsc', 'fp', 'ppnich-icdc', 'fssg', 'rtay-osdp', 'esspulodd', 'wise-scope-fellowship', 'asdtpwff', 'ksy', 'mssg', 'iss-goa', 'intss', 'asekkmbmtsny', 'bauuyapcc', 'mmmsyh']
+2026-06-17 17:38:41,002 - INFO - Saved catalog JSON to data\catalog.json
+2026-06-17 17:38:41,069 - INFO - Saved catalog CSV to data\catalog.csv
+2026-06-17 17:38:59,922 - INFO - Starting Scheme Details Downloader (Phase 2)
+2026-06-17 17:38:59,934 - INFO - Loaded 5 schemes from catalog to download details.
+2026-06-17 17:39:09,509 - INFO - Scheme Details Downloader completed.
+2026-06-17 17:39:09,509 - INFO - Total processed: 5
+2026-06-17 17:39:09,509 - INFO - Successfully downloaded: 5
+2026-06-17 17:39:09,509 - INFO - Failed downloads: 0
+2026-06-17 17:39:09,509 - INFO - Skipped (already exists): 0
+2026-06-17 17:39:15,900 - INFO - Starting Normalized Dataset Builder (Phase 3)
+2026-06-17 17:39:15,901 - INFO - Found 5 raw scheme files to process.
+2026-06-17 17:39:15,948 - ERROR - Error processing raw file sfava.json: 'NoneType' object has no attribute 'strip'
+2026-06-17 17:39:15,980 - INFO - Successfully processed 4 schemes.
+2026-06-17 17:39:15,981 - INFO - Saved processed dataset to data\processed\all_schemes.json
+2026-06-17 17:39:15,981 - INFO - Missing Fields Summary:
+2026-06-17 17:39:15,981 - INFO -   - description: 0 schemes have empty/missing value
+2026-06-17 17:39:15,981 - INFO -   - benefits: 1 schemes have empty/missing value
+2026-06-17 17:39:15,981 - INFO -   - eligibility: 0 schemes have empty/missing value
+2026-06-17 17:39:15,981 - INFO -   - documents_required: 2 schemes have empty/missing value
+2026-06-17 17:39:15,981 - INFO -   - application_process: 1 schemes have empty/missing value
+2026-06-17 17:39:15,981 - INFO -   - faqs: 0 schemes have empty/missing value
+2026-06-17 17:39:33,007 - INFO - Starting Normalized Dataset Builder (Phase 3)
+2026-06-17 17:39:33,008 - INFO - Found 5 raw scheme files to process.
+2026-06-17 17:39:33,012 - INFO - Successfully processed 5 schemes.
+2026-06-17 17:39:33,012 - INFO - Saved processed dataset to data\processed\all_schemes.json
+2026-06-17 17:39:33,012 - INFO - Missing Fields Summary:
+2026-06-17 17:39:33,012 - INFO -   - description: 0 schemes have empty/missing value
+2026-06-17 17:39:33,012 - INFO -   - benefits: 1 schemes have empty/missing value
+2026-06-17 17:39:33,012 - INFO -   - eligibility: 0 schemes have empty/missing value
+2026-06-17 17:39:33,012 - INFO -   - documents_required: 2 schemes have empty/missing value
+2026-06-17 17:39:33,012 - INFO -   - application_process: 1 schemes have empty/missing value
+2026-06-17 17:39:33,012 - INFO -   - faqs: 0 schemes have empty/missing value
+2026-06-17 17:39:37,672 - INFO - Starting Document Creator & Ingestion Packager (Phases 4 & 5)
+2026-06-17 17:39:37,690 - INFO - Successfully created 150 RAG documents/chunks.
+2026-06-17 17:39:37,690 - INFO - Saved vector-ready dataset to data\vector_ready\documents.json
+2026-06-17 17:39:37,690 - INFO - Generating Ingestion Validation Report...
+2026-06-17 17:39:37,692 - INFO - Validation report saved to logs\report.txt
+2026-06-17 17:39:37,692 - INFO - 
+==================================================
+GOVERNMENT SCHEME INGESTION PIPELINE VALIDATION REPORT
+==================================================
+Total Schemes Downloaded:  5
+Total Documents Created:   150
+Failed Downloads:          0
+Duplicate Slugs:           0
+
+Dataset Sizes:
+  - Processed Dataset:     0.11 MB
+  - Vector-Ready Dataset:  0.16 MB
+
+Missing Fields Summary (Schemes missing content):
+  - Description:           0
+  - Benefits:              1
+  - Eligibility:           0
+  - Documents Required:     2
+  - Application Process:   1
+  - FAQs:                  0
+==================================================
+
+2026-06-17 17:40:06,261 - INFO - Starting Normalized Dataset Builder (Phase 3)
+2026-06-17 17:40:06,262 - INFO - Found 5 raw scheme files to process.
+2026-06-17 17:40:06,267 - INFO - Successfully processed 5 schemes.
+2026-06-17 17:40:06,267 - INFO - Saved processed dataset to data\processed\all_schemes.json
+2026-06-17 17:40:06,267 - INFO - Missing Fields Summary:
+2026-06-17 17:40:06,267 - INFO -   - description: 0 schemes have empty/missing value
+2026-06-17 17:40:06,267 - INFO -   - benefits: 1 schemes have empty/missing value
+2026-06-17 17:40:06,267 - INFO -   - eligibility: 0 schemes have empty/missing value
+2026-06-17 17:40:06,267 - INFO -   - documents_required: 2 schemes have empty/missing value
+2026-06-17 17:40:06,267 - INFO -   - application_process: 1 schemes have empty/missing value
+2026-06-17 17:40:06,267 - INFO -   - faqs: 0 schemes have empty/missing value
+2026-06-17 17:40:10,517 - INFO - Starting Document Creator & Ingestion Packager (Phases 4 & 5)
+2026-06-17 17:40:10,538 - INFO - Successfully created 81 RAG documents/chunks.
+2026-06-17 17:40:10,538 - INFO - Saved vector-ready dataset to data\vector_ready\documents.json
+2026-06-17 17:40:10,538 - INFO - Generating Ingestion Validation Report...
+2026-06-17 17:40:10,540 - INFO - Validation report saved to logs\report.txt
+2026-06-17 17:40:10,540 - INFO - 
+==================================================
+GOVERNMENT SCHEME INGESTION PIPELINE VALIDATION REPORT
+==================================================
+Total Schemes Downloaded:  5
+Total Documents Created:   81
+Failed Downloads:          0
+Duplicate Slugs:           0
+
+Dataset Sizes:
+  - Processed Dataset:     0.06 MB
+  - Vector-Ready Dataset:  0.08 MB
+
+Missing Fields Summary (Schemes missing content):
+  - Description:           0
+  - Benefits:              1
+  - Eligibility:           0
+  - Documents Required:     2
+  - Application Process:   1
+  - FAQs:                  0
+==================================================
+
+2026-06-17 17:41:35,177 - INFO - Starting Normalized Dataset Builder (Phase 3)
+2026-06-17 17:41:35,177 - INFO - Found 5 raw scheme files to process.
+2026-06-17 17:41:35,182 - INFO - Successfully processed 5 schemes.
+2026-06-17 17:41:35,182 - INFO - Saved processed dataset to data\processed\all_schemes.json
+2026-06-17 17:41:35,182 - INFO - Missing Fields Summary:
+2026-06-17 17:41:35,182 - INFO -   - description: 0 schemes have empty/missing value
+2026-06-17 17:41:35,182 - INFO -   - benefits: 1 schemes have empty/missing value
+2026-06-17 17:41:35,182 - INFO -   - eligibility: 0 schemes have empty/missing value
+2026-06-17 17:41:35,182 - INFO -   - documents_required: 2 schemes have empty/missing value
+2026-06-17 17:41:35,182 - INFO -   - application_process: 1 schemes have empty/missing value
+2026-06-17 17:41:35,182 - INFO -   - faqs: 0 schemes have empty/missing value
