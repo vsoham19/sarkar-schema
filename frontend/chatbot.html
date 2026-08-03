@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bharat Sahayak | AI Government Guide</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Design System Theme Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-primary-container": "#777eea",
+                "on-background": "#191c1d",
+                "primary": "#00003c",
+                "inverse-primary": "#bfc2ff",
+                "on-secondary": "#ffffff",
+                "on-tertiary-fixed-variant": "#035300",
+                "tertiary": "#000f00",
+                "primary-container": "#000080",
+                "error": "#ba1a1a",
+                "on-surface-variant": "#464653",
+                "surface-tint": "#4b53bc",
+                "on-secondary-fixed": "#2e1500",
+                "surface-bright": "#f8f9fa",
+                "outline-variant": "#c6c5d5",
+                "secondary-fixed-dim": "#ffb77a",
+                "surface-variant": "#e1e3e4",
+                "tertiary-fixed-dim": "#72de5c",
+                "on-secondary-container": "#683700",
+                "on-tertiary-container": "#319e23",
+                "on-tertiary": "#ffffff",
+                "surface-container-high": "#e7e8e9",
+                "secondary": "#8f4e00",
+                "on-error": "#ffffff",
+                "outline": "#767684",
+                "primary-fixed-dim": "#bfc2ff",
+                "secondary-fixed": "#ffdcc2",
+                "on-primary-fixed": "#00006e",
+                "on-tertiary-fixed": "#012200",
+                "primary-fixed": "#e0e0ff",
+                "on-primary": "#ffffff",
+                "surface-container-low": "#f3f4f5",
+                "secondary-container": "#fe9832",
+                "surface-container-lowest": "#ffffff",
+                "surface": "#f8f9fa",
+                "tertiary-container": "#012900",
+                "on-surface": "#191c1d",
+                "on-error-container": "#93000a",
+                "tertiary-fixed": "#8dfc75",
+                "error-container": "#ffdad6",
+                "surface-container-highest": "#e1e3e4",
+                "background": "#f8f9fa",
+                "inverse-surface": "#2e3132",
+                "inverse-on-surface": "#f0f1f2",
+                "on-secondary-fixed-variant": "#6d3a00",
+                "on-primary-fixed-variant": "#3239a3",
+                "surface-dim": "#d9dadb",
+                "surface-container": "#edeeef"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "lg": "24px",
+                "xl": "32px",
+                "md": "16px",
+                "gutter": "20px",
+                "container-max": "1200px",
+                "xs": "4px",
+                "sm": "8px",
+                "unit": "4px"
+            },
+            "fontFamily": {
+                "body-md": ["Inter"],
+                "body-sm": ["Inter"],
+                "label-sm": ["Inter"],
+                "headline-md": ["Plus Jakarta Sans"],
+                "headline-lg-mobile": ["Plus Jakarta Sans"],
+                "body-lg": ["Inter"],
+                "headline-lg": ["Plus Jakarta Sans"],
+                "headline-sm": ["Plus Jakarta Sans"],
+                "label-md": ["Inter"]
+            },
+            "fontSize": {
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .chat-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .chat-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .chat-scrollbar::-webkit-scrollbar-thumb {
+            background: #c6c5d5;
+            border-radius: 10px;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-message {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Sidebar Navigation Shell -->
+<aside class="hidden md:flex flex-col fixed left-0 top-0 h-full w-64 border-r border-outline-variant bg-surface-container-low z-40 transition-all duration-300">
+<div class="px-md py-lg flex flex-col h-full">
+<div class="flex items-center gap-sm mb-xl">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<div>
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">Bharat Sahayak</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-75">AI Government Guide</p>
+</div>
+</div>
+<button onclick="startNewChat()" class="flex items-center justify-center gap-sm bg-primary text-white py-md px-lg rounded-xl font-label-md hover:bg-primary-container transition-transform active:scale-95 mb-lg shadow-sm">
+<span class="material-symbols-outlined">add</span>
+                New Chat
+            </button>
+<nav class="flex-1 space-y-xs">
+<p class="px-sm text-xs font-bold text-outline uppercase tracking-widest mb-sm">History</p>
+<a class="flex items-center gap-md px-md py-sm rounded-lg bg-primary-container text-on-primary-container font-bold group transition-colors" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-md truncate">Farmer Schemes Mah...</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-variant transition-colors group" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="font-label-md">Saved Schemes</span>
+</a>
+<a onclick="openProfileModal(); return false;" class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-variant transition-colors group cursor-pointer" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md">Settings</span>
+</a>
+</nav>
+<div class="mt-auto pt-lg border-t border-outline-variant flex flex-col gap-xs">
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-label-md">Help</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-on-surface-variant hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-md">Logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="md:ml-64 flex flex-col min-h-screen relative">
+<!-- Top App Bar -->
+<header class="fixed top-0 right-0 left-0 md:left-64 z-30 bg-surface shadow-sm px-lg py-md flex justify-between items-center h-16">
+<div class="flex items-center gap-md">
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center gap-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<span class="font-label-md text-on-surface-variant">AI Assistant Online</span>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="p-sm rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">language</span>
+</button>
+<div onclick="openProfileModal()" class="flex items-center gap-sm bg-surface-container-low px-sm py-xs rounded-full border border-outline-variant cursor-pointer hover:bg-surface-container-high transition-colors">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional studio portrait of an Indian male farmer in his early 30s, smiling warmly, wearing a simple cotton shirt. The lighting is soft and natural, emphasizing trust and institutional reliability. The background is a clean, neutral soft gray, maintaining a modern light-mode Gov-Tech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH2hZZU-0melgKKxTqRHEolAo-mFy6uUQ5b5pPxZD_kvtiibeJDbo9YlvEPGUL95xFou4CteQmgJzcyoybRigoTTUahj4lqx1M_fHFKAAms-xvPvgEhOxgrANOOdP-cYAiuf9ep6HUglouqXP3yO5XvykJrkEQa9N-JVBUgxQ9b3QFOy-JXz7qs1-ZrxlmMlm_v8hFOgVkDmvtuKutSBcxJaFSju9ajDix_RtIGqBY6342fB4wKOArrfREs_By5sYzs6R3lKQWj9xy"/>
+<span id="header-profile-name" class="font-label-md hidden sm:block pr-sm">Setup Profile</span>
+</div>
+</div>
+</header>
+<!-- Chat Container -->
+<section class="flex-1 flex flex-col pt-20 pb-40 px-md md:px-lg overflow-y-auto chat-scrollbar">
+<div class="max-w-[900px] mx-auto w-full space-y-xl">
+<!-- Timestamp Separator -->
+<div class="flex justify-center">
+<span class="px-md py-xs bg-surface-container text-outline text-[10px] font-bold uppercase tracking-widest rounded-full">Today</span>
+</div>
+<!-- User Message -->
+<div class="flex flex-col items-end animate-message">
+<div class="max-w-[85%] bg-primary text-white px-lg py-md rounded-2xl rounded-tr-none shadow-md">
+<p class="font-body-md">I am 32, a farmer from Maharashtra, income is 2.5 LPA. Which schemes can I get?</p>
+</div>
+<span class="text-[10px] text-outline mt-xs mr-sm">10:42 AM</span>
+</div>
+<!-- AI Message -->
+<div class="flex flex-col items-start animate-message" style="animation-delay: 0.2s;">
+<div class="flex gap-md w-full">
+<div class="w-10 h-10 rounded-xl bg-primary flex-shrink-0 flex items-center justify-center text-white">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V9a2 2 0 00-2-2H7a2 2 0 00-2 2v8a2 2 0 002 2zM9 9h.01M15 9h.01M8 14h8"></path>
+</svg>
+</div>
+<div class="flex-1">
+<div class="max-w-[90%] bg-surface-container-low border border-outline-variant text-on-surface px-lg py-md rounded-2xl rounded-tl-none shadow-sm mb-md">
+<p class="font-body-md">Based on 4,700+ schemes, I found the top 5 matches for you in Maharashtra for the category of Agriculture and Rural Development. Here are the most relevant opportunities:</p>
+</div>
+<!-- Scheme Results Bento Grid -->
+<div class="bento-grid mt-lg">
+<!-- Card 1 -->
+<div class="bg-white border border-outline-variant rounded-xl p-md flex flex-col h-full hover:shadow-lg hover:border-primary transition-all group cursor-pointer">
+<div class="flex justify-between items-start mb-sm">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-extrabold uppercase px-sm py-xs rounded">98% Match</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary">arrow_outward</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-xs">PM-Kisan Samman Nidhi</h3>
+<p class="text-xs text-on-surface-variant font-medium mb-md">Category: Direct Income Support</p>
+<div class="bg-surface-container-low rounded-lg p-sm mt-auto">
+<p class="text-xs font-bold text-primary uppercase mb-1">Key Benefit</p>
+<p class="font-body-sm text-on-surface">₹6,000 per year in three equal installments.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white border border-outline-variant rounded-xl p-md flex flex-col h-full hover:shadow-lg hover:border-primary transition-all group cursor-pointer">
+<div class="flex justify-between items-start mb-sm">
+<span class="bg-secondary-fixed text-on-secondary-fixed text-[10px] font-extrabold uppercase px-sm py-xs rounded">95% Match</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary">arrow_outward</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-xs">PM Fasal Bima Yojana</h3>
+<p class="text-xs text-on-surface-variant font-medium mb-md">Category: Crop Insurance</p>
+<div class="bg-surface-container-low rounded-lg p-sm mt-auto">
+<p class="text-xs font-bold text-primary uppercase mb-1">Key Benefit</p>
+<p class="font-body-sm text-on-surface">Full insurance coverage against crop failure.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white border border-outline-variant rounded-xl p-md flex flex-col h-full hover:shadow-lg hover:border-primary transition-all group cursor-pointer">
+<div class="flex justify-between items-start mb-sm">
+<span class="bg-surface-container-highest text-on-surface-variant text-[10px] font-extrabold uppercase px-sm py-xs rounded">89% Match</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary">arrow_outward</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-xs">MahaDBT Farmer</h3>
+<p class="text-xs text-on-surface-variant font-medium mb-md">Category: State Subsidy</p>
+<div class="bg-surface-container-low rounded-lg p-sm mt-auto">
+<p class="text-xs font-bold text-primary uppercase mb-1">Key Benefit</p>
+<p class="font-body-sm text-on-surface">Up to 50% subsidy on farm machinery &amp; tools.</p>
+</div>
+</div>
+</div>
+<button class="mt-lg flex items-center gap-sm text-primary font-label-md hover:underline">
+                                View all 5 matches <span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+<span class="text-[10px] text-outline mt-sm ml-14">10:43 AM</span>
+</div>
+</div>
+</section>
+<!-- Bottom Chat Input & Suggestions -->
+<div class="fixed bottom-0 right-0 left-0 md:left-64 bg-surface p-md md:p-lg border-t border-outline-variant">
+<div class="max-w-[800px] mx-auto w-full">
+<!-- Suggestions Chips -->
+<div class="flex gap-sm overflow-x-auto pb-md no-scrollbar">
+<button class="flex-shrink-0 px-md py-sm bg-white border border-outline-variant rounded-full font-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors whitespace-nowrap">
+                        Check eligibility for PM-Kisan
+                    </button>
+<button class="flex-shrink-0 px-md py-sm bg-white border border-outline-variant rounded-full font-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors whitespace-nowrap">
+                        Schemes for senior citizens
+                    </button>
+<button class="flex-shrink-0 px-md py-sm bg-white border border-outline-variant rounded-full font-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors whitespace-nowrap">
+                        How to apply for MahaDBT?
+                    </button>
+</div>
+<!-- Input Box -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-md flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline group-focus-within:text-primary transition-colors">description</span>
+</div>
+<input id="chat-input" class="w-full bg-surface-container-low border border-outline-variant rounded-2xl py-lg pl-12 pr-16 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all font-body-md placeholder:text-outline shadow-sm" placeholder="Ask about any government scheme..." type="text"/>
+<button id="send-btn" class="absolute inset-y-md right-md bg-secondary-container text-on-secondary-container w-10 h-10 rounded-xl flex items-center justify-center hover:shadow-md transition-all active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+<p class="text-center text-[10px] text-outline mt-sm">Bharat Sahayak provides info from official portals. Always verify details on India.gov.in</p>
+</div>
+</div>
+</main>
+<!-- Footer (Standard Shared Component Style) -->
+<footer class="md:ml-64 w-full py-xl px-lg bg-surface-container-highest flex flex-col items-center gap-md">
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">National Portal of India</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Digital India</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Disclaimer</a>
+</div>
+<p class="font-label-sm text-on-surface-variant text-center">© 2024 Bharat Sahayak. Official Government Information Hub.</p>
+</footer>
+
+<!-- Onboarding / Profile Modal -->
+<div id="profile-modal" class="fixed inset-0 bg-black/60 z-50 flex items-center justify-center hidden backdrop-blur-sm">
+    <div class="bg-white rounded-2xl p-lg max-w-md w-full mx-md border border-outline-variant shadow-2xl animate-message">
+        <div class="flex justify-between items-center mb-md border-b border-outline-variant pb-sm">
+            <div class="flex items-center gap-sm">
+                <span class="material-symbols-outlined text-primary text-2xl">account_circle</span>
+                <h2 class="font-headline-sm text-headline-sm text-primary font-bold">Setup Your Profile</h2>
+            </div>
+            <button id="profile-close-btn" type="button" onclick="closeProfileModal()" class="p-xs rounded-full hover:bg-surface-container-high transition-colors hidden">
+                <span class="material-symbols-outlined text-outline hover:text-primary">close</span>
+            </button>
+        </div>
+        <p class="text-on-surface-variant font-body-sm mb-lg">Tell us about yourself to match government schemes specifically tailored to your eligibility.</p>
+        
+        <form id="profile-form" class="space-y-md">
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase mb-xs" for="profile-gender">Gender</label>
+                <select id="profile-gender" required class="w-full bg-surface-container-low border border-outline-variant rounded-xl py-md px-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none font-body-md">
+                    <option value="" disabled selected>Select gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Transgender">Transgender / Other</option>
+                    <option value="Prefer not to say">Prefer not to say / All</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase mb-xs" for="profile-caste">Category / Caste</label>
+                <select id="profile-caste" required class="w-full bg-surface-container-low border border-outline-variant rounded-xl py-md px-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none font-body-md">
+                    <option value="" disabled selected>Select caste category</option>
+                    <option value="General">General (Unreserved)</option>
+                    <option value="OBC">OBC (Other Backward Classes)</option>
+                    <option value="SC">SC (Scheduled Caste)</option>
+                    <option value="ST">ST (Scheduled Tribe)</option>
+                    <option value="EWS">EWS (Economically Weaker Section)</option>
+                    <option value="Minority">Minority Communities</option>
+                    <option value="Others">Others / All Categories</option>
+                </select>
+            </div>
+            
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase mb-xs" for="profile-state">Beneficiary State</label>
+                <select id="profile-state" required class="w-full bg-surface-container-low border border-outline-variant rounded-xl py-md px-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none font-body-md">
+                    <option value="" disabled selected>Select your state</option>
+                    <option value="All States">All States / Central Only</option>
+                    <option value="Maharashtra">Maharashtra</option>
+                    <option value="Gujarat">Gujarat</option>
+                    <option value="Karnataka">Karnataka</option>
+                    <option value="Tamil Nadu">Tamil Nadu</option>
+                    <option value="Uttar Pradesh">Uttar Pradesh</option>
+                    <option value="Rajasthan">Rajasthan</option>
+                    <option value="Madhya Pradesh">Madhya Pradesh</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="West Bengal">West Bengal</option>
+                    <option value="Bihar">Bihar</option>
+                    <option value="Kerala">Kerala</option>
+                    <option value="Punjab">Punjab</option>
+                    <option value="Haryana">Haryana</option>
+                    <option value="Andhra Pradesh">Andhra Pradesh</option>
+                    <option value="Telangana">Telangana</option>
+                </select>
+            </div>
+            
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase mb-xs" for="profile-category">Beneficiary Category</label>
+                <select id="profile-category" required class="w-full bg-surface-container-low border border-outline-variant rounded-xl py-md px-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none font-body-md">
+                    <option value="" disabled selected>Select category interest</option>
+                    <option value="Agriculture, Fishery & Forestry">Agriculture, Fishery & Forestry</option>
+                    <option value="Education & Learning">Education & Learning</option>
+                    <option value="Business & Entrepreneurship">Business & Entrepreneurship</option>
+                    <option value="Social Welfare & Empowerment">Social Welfare & Empowerment</option>
+                    <option value="Health & Wellness">Health & Wellness</option>
+                    <option value="Banking, Financial Services & Insurance">Banking, Financial Services & Insurance</option>
+                    <option value="Housing & Shelter">Housing & Shelter</option>
+                    <option value="Employment">Employment</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block text-xs font-bold text-primary uppercase mb-xs" for="profile-level">Scheme Level</label>
+                <select id="profile-level" required class="w-full bg-surface-container-low border border-outline-variant rounded-xl py-md px-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none font-body-md">
+                    <option value="all">All Levels (Central & State)</option>
+                    <option value="central">Central Government Only</option>
+                    <option value="state">State Government Only</option>
+                </select>
+            </div>
+
+            <button type="submit" class="w-full bg-primary text-white py-md px-lg rounded-xl font-label-md hover:bg-primary-container transition-all shadow-md active:scale-98">
+                Save & Continue
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- Scheme Details Modal -->
+<div id="details-modal" class="fixed inset-0 bg-black/60 z-50 flex items-center justify-center hidden backdrop-blur-sm">
+    <div class="bg-white rounded-2xl p-lg max-w-2xl w-full mx-md border border-outline-variant shadow-2xl animate-message flex flex-col max-h-[85vh]">
+        <div class="flex justify-between items-start mb-md border-b border-outline-variant pb-sm">
+            <div>
+                <h2 id="details-title" class="font-headline-md text-headline-md text-primary font-bold">Scheme Title</h2>
+                <p id="details-section" class="text-xs text-on-surface-variant font-semibold mt-1 uppercase tracking-wider bg-surface-container px-sm py-xs rounded inline-block">Section Name</p>
+            </div>
+            <button onclick="closeSchemeDetails()" class="p-xs rounded-full hover:bg-surface-container-high transition-colors">
+                <span class="material-symbols-outlined text-outline hover:text-primary">close</span>
+            </button>
+        </div>
+        
+        <div class="flex-1 overflow-y-auto chat-scrollbar pr-sm mb-lg text-on-background font-body-md whitespace-pre-wrap leading-relaxed" id="details-content">
+            <!-- Full details will be inserted here -->
+        </div>
+        
+        <div class="flex justify-end gap-md border-t border-outline-variant pt-md mt-auto">
+            <button onclick="closeSchemeDetails()" class="px-lg py-md border border-outline-variant text-primary rounded-xl font-label-md hover:bg-surface-container-low transition-colors">
+                Close
+            </button>
+            <a id="details-link" target="_blank" class="px-lg py-md bg-secondary-container text-on-secondary-container rounded-xl font-label-md hover:shadow-md transition-all flex items-center gap-sm font-bold">
+                Visit Official Portal
+                <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Configuration
+    const API_BASE = localStorage.getItem('API_BASE') || (
+        window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' 
+            ? 'http://localhost:8000' 
+            : 'https://sarkar-schema-backend.onrender.com'
+    );
+
+    // Initialize State (Phase 6.6)
+    let sessionId = localStorage.getItem('session_id');
+    if (!sessionId) {
+        sessionId = crypto.randomUUID();
+        localStorage.setItem('session_id', sessionId);
+    }
+    let userProfile = null;
+    let lastUserQuery = '';
+
+    // DOM Elements
+    const chatContainer = document.querySelector('section.chat-scrollbar');
+    const messagesWrapper = document.querySelector('section.chat-scrollbar > div');
+    const chatInput = document.getElementById('chat-input');
+    const sendBtn = document.getElementById('send-btn');
+    const headerProfileName = document.getElementById('header-profile-name');
+
+    // On Load
+    document.addEventListener('DOMContentLoaded', async () => {
+        // Load session and profile from MongoDB
+        try {
+            const res = await fetch(`${API_BASE}/api/session/${sessionId}`);
+            if (res.ok) {
+                const data = await res.json();
+                userProfile = data.user_profile;
+                setupProfileUI();
+                
+                if (data.messages && data.messages.length > 0) {
+                    restoreChatHistory(data.messages);
+                } else {
+                    if (!userProfile || !userProfile.state) {
+                        openProfileModal();
+                    } else {
+                        startNewChat();
+                    }
+                }
+            } else {
+                openProfileModal();
+            }
+        } catch (error) {
+            console.error("Error loading session:", error);
+            openProfileModal();
+        }
+        
+        // Set up parameters if redirected from landing page
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('focus') === 'search') {
+            setTimeout(() => {
+                chatInput.focus();
+            }, 300);
+        }
+    });
+
+    function restoreChatHistory(messages) {
+        messagesWrapper.innerHTML = `
+            <div class="flex justify-center">
+                <span class="px-md py-xs bg-surface-container text-outline text-[10px] font-bold uppercase tracking-widest rounded-full">Conversation Restored</span>
+            </div>
+        `;
+        messages.forEach(msg => {
+            addMessage(msg.role, msg.content, msg.eligible_schemes, msg.citations);
+        });
+    }
+
+    // Profile Form Handler
+    document.getElementById('profile-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const profile = {
+            state: document.getElementById('profile-state').value,
+            category: document.getElementById('profile-caste').value, // Map Caste (profile-caste) to category for backend validation
+            gender: document.getElementById('profile-gender').value,
+            caste: document.getElementById('profile-caste').value,
+            scheme_category: document.getElementById('profile-category').value,
+            scheme_level: document.getElementById('profile-level').value,
+            age: userProfile ? userProfile.age : null,
+            annual_family_income: userProfile ? userProfile.annual_family_income : null,
+            class12_percentage: userProfile ? userProfile.class12_percentage : null,
+            class10_percentage: userProfile ? userProfile.class10_percentage : null,
+            occupation: userProfile ? userProfile.occupation : null,
+            education: userProfile ? userProfile.education : null,
+            disability_status: userProfile ? userProfile.disability_status : null,
+            minority_status: userProfile ? userProfile.minority_status : null,
+            farmer_status: userProfile ? userProfile.farmer_status : null,
+            labour_registration: userProfile ? userProfile.labour_registration : null,
+            marital_status: userProfile ? userProfile.marital_status : null
+        };
+        
+        // Save to backend database
+        fetch(`${API_BASE}/api/session/${sessionId}/profile`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(profile)
+        }).then(res => {
+            if (res.ok) {
+                userProfile = profile;
+                setupProfileUI();
+                closeProfileModal();
+                
+                // Clear chat and show greeting
+                messagesWrapper.innerHTML = `
+                    <div class="flex justify-center">
+                        <span class="px-md py-xs bg-surface-container text-outline text-[10px] font-bold uppercase tracking-widest rounded-full">Conversation Started</span>
+                    </div>
+                `;
+                addMessage('ai', 'Namaste! Your profile is set up successfully. How can I help you find eligible schemes today?');
+            } else {
+                alert("Failed to save profile context to server database.");
+            }
+        }).catch(err => {
+            console.error("Error saving profile:", err);
+            alert("Connection error: Failed to save profile context.");
+        });
+    });
+
+    function setupProfileUI() {
+        if (userProfile) {
+            if (headerProfileName) {
+                headerProfileName.innerText = `${userProfile.gender} • ${userProfile.caste}`;
+            }
+        } else {
+            if (headerProfileName) {
+                headerProfileName.innerText = 'Setup Profile';
+            }
+        }
+    }
+
+    window.openProfileModal = function() {
+        const modal = document.getElementById('profile-modal');
+        const closeBtn = document.getElementById('profile-close-btn');
+        
+        if (userProfile && userProfile.state) {
+            closeBtn.classList.remove('hidden');
+        } else {
+            closeBtn.classList.add('hidden');
+        }
+        
+        if (userProfile) {
+            document.getElementById('profile-state').value = userProfile.state || '';
+            document.getElementById('profile-category').value = userProfile.scheme_category || '';
+            document.getElementById('profile-level').value = userProfile.scheme_level || 'all';
+            document.getElementById('profile-gender').value = userProfile.gender || '';
+            document.getElementById('profile-caste').value = userProfile.category || userProfile.caste || '';
+        }
+        
+        modal.classList.remove('hidden');
+    }
+
+    window.closeProfileModal = function() {
+        const modal = document.getElementById('profile-modal');
+        modal.classList.add('hidden');
+    }
+
+    window.startNewChat = function() {
+        // Generate new session ID to clear history (Phase 6.6)
+        sessionId = crypto.randomUUID();
+        localStorage.setItem('session_id', sessionId);
+        
+        // Clear chat history wrapper
+        messagesWrapper.innerHTML = `
+            <div class="flex justify-center">
+                <span class="px-md py-xs bg-surface-container text-outline text-[10px] font-bold uppercase tracking-widest rounded-full">Conversation Started</span>
+            </div>
+        `;
+        
+        if (userProfile && userProfile.state) {
+            setupProfileUI();
+            // Sync current profile to new session
+            fetch(`${API_BASE}/api/session/${sessionId}/profile`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(userProfile)
+            }).catch(err => console.error("Error syncing profile:", err));
+            
+            addMessage('ai', 'Namaste! I am Bharat Sahayak, your AI-powered government scheme guide. I have loaded your profile. How can I help you today?');
+        } else {
+            userProfile = null;
+            setupProfileUI();
+            addMessage('ai', 'Namaste! Please complete your profile details to match eligible government schemes.');
+            openProfileModal();
+        }
+    }
+
+    // Dynamic message adder
+    function addMessage(sender, text, bentoResults = null, citations = null, missingFields = null) {
+        const messageDiv = document.createElement('div');
+        
+        if (sender === 'user') {
+            messageDiv.className = 'flex flex-col items-end animate-message';
+            messageDiv.innerHTML = `
+                <div class="max-w-[85%] bg-primary text-white px-lg py-md rounded-2xl rounded-tr-none shadow-md">
+                    <p class="font-body-md">${escapeHTML(text)}</p>
+                </div>
+                <span class="text-[10px] text-outline mt-xs mr-sm">${getCurrentTime()}</span>
+            `;
+        } else {
+            messageDiv.className = 'flex flex-col items-start animate-message';
+            
+            // Format citations HTML
+            let citationsHTML = '';
+            if (citations && citations.length > 0) {
+                citationsHTML = renderCitationsHTML(citations);
+            }
+            
+            // Format bento recommendations HTML
+            let bentoHTML = '';
+            if (bentoResults && bentoResults.length > 0 && (!missingFields || missingFields.length === 0)) {
+                bentoHTML = renderBentoHTML(bentoResults);
+            }
+            
+            // Format missing fields form HTML
+            let missingFieldsFormHTML = '';
+            if (missingFields && missingFields.length > 0) {
+                missingFieldsFormHTML = renderMissingFieldsForm(missingFields);
+            }
+            
+            messageDiv.innerHTML = `
+                <div class="flex gap-md w-full">
+                    <div class="w-10 h-10 rounded-xl bg-primary flex-shrink-0 flex items-center justify-center text-white">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V9a2 2 0 00-2-2H7a2 2 0 00-2 2v8a2 2 0 002 2zM9 9h.01M15 9h.01M8 14h8"></path>
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <div class="max-w-[90%] bg-surface-container-low border border-outline-variant text-on-surface px-lg py-md rounded-2xl rounded-tl-none shadow-sm mb-md">
+                            <p class="font-body-md">${formatMarkdown(text)}</p>
+                        </div>
+                        ${citationsHTML}
+                        ${bentoHTML}
+                        ${missingFieldsFormHTML}
+                    </div>
+                </div>
+                <span class="text-[10px] text-outline mt-sm ml-14">${getCurrentTime()}</span>
+            `;
+        }
+        
+        messagesWrapper.appendChild(messageDiv);
+        scrollChatToBottom();
+    }
+
+    // Unified Send logic
+    async function handleSendMessage() {
+        const queryText = chatInput.value.trim();
+        if (!queryText) return;
+        
+        // Add user bubble
+        addMessage('user', queryText);
+        chatInput.value = '';
+        
+        // Save query text as last user query for missing fields re-evaluations
+        lastUserQuery = queryText;
+        
+        // Show typing indicator
+        showTypingIndicator();
+        toggleInputs(true);
+        
+        try {
+            // Call Recommendations endpoint (Phase 6.6)
+            const res = await fetch(`${API_BASE}/api/recommendations`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    user_message: queryText,
+                    session_id: sessionId,
+                    top_k: 3
+                })
+            });
+            
+            if (!res.ok) throw new Error('Recommendations API returned error status');
+            const data = await res.json();
+            
+            // Save updated profile
+            userProfile = data.updated_profile;
+            setupProfileUI();
+            
+            // Extract citations from eligible schemes
+            const citations = [];
+            if (data.eligible_schemes) {
+                data.eligible_schemes.forEach(sch => {
+                    citations.push({
+                        scheme_name: sch.scheme_name,
+                        section: sch.section,
+                        source_url: sch.source_url
+                    });
+                });
+            }
+            
+            removeTypingIndicator();
+            addMessage('ai', data.explanation, data.eligible_schemes, citations, data.missing_fields);
+            
+        } catch (error) {
+            console.error('Error contacting backend API:', error);
+            removeTypingIndicator();
+            addMessage('ai', 'I encountered a connection issue while contacting the scheme database. Please verify the FastAPI server is running at `http://localhost:8000` and try again.');
+        } finally {
+            toggleInputs(false);
+            chatInput.focus();
+        }
+    }
+
+    // Input toggle
+    function toggleInputs(disabled) {
+        chatInput.disabled = disabled;
+        sendBtn.disabled = disabled;
+        if (disabled) {
+            sendBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        } else {
+            sendBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+        }
+    }
+
+    // Typing loader utilities
+    function showTypingIndicator() {
+        const indicator = document.createElement('div');
+        indicator.id = 'typing-indicator';
+        indicator.className = 'flex flex-col items-start animate-message';
+        indicator.innerHTML = `
+            <div class="flex gap-md w-full">
+                <div class="w-10 h-10 rounded-xl bg-primary flex-shrink-0 flex items-center justify-center text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V9a2 2 0 00-2-2H7a2 2 0 00-2 2v8a2 2 0 002 2zM9 9h.01M15 9h.01M8 14h8"></path>
+                    </svg>
+                </div>
+                <div class="flex-1">
+                    <div class="max-w-[150px] bg-surface-container-low border border-outline-variant px-lg py-md rounded-2xl rounded-tl-none shadow-sm flex items-center gap-sm">
+                        <span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse" style="animation-delay: 0s"></span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse" style="animation-delay: 0.2s"></span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse" style="animation-delay: 0.4s"></span>
+                    </div>
+                </div>
+            </div>
+        `;
+        messagesWrapper.appendChild(indicator);
+        scrollChatToBottom();
+    }
+
+    // Score to percentage sigmoid mapper with logit scaling factor of 3.0
+    function getMatchPercentage(score) {
+        const prob = 1 / (1 + Math.exp(-score * 3.0));
+        const pct = Math.round(prob * 100);
+        return Math.max(68, Math.min(pct, 98));
+    }
+
+    function removeTypingIndicator() {
+        const ind = document.getElementById('typing-indicator');
+        if (ind) ind.remove();
+    }
+
+    // Scroll helper
+    function scrollChatToBottom() {
+        chatContainer.scrollTop = chatContainer.scrollHeight;
+    }
+
+    // Input Listeners
+    chatInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+            handleSendMessage();
+        }
+    });
+    sendBtn.addEventListener('click', handleSendMessage);
+
+    // Suggestions chips clicks
+    document.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', function() {
+            if (this.classList.contains('whitespace-nowrap')) {
+                chatInput.value = this.innerText.trim();
+                handleSendMessage();
+            }
+        });
+    });
+
+    window.selectStatusCard = function(btn, field, value) {
+        const parent = btn.parentElement;
+        parent.querySelectorAll('button').forEach(b => {
+            b.classList.remove('bg-primary', 'text-white', 'border-primary');
+            b.classList.add('bg-white', 'text-on-surface', 'border-outline-variant');
+        });
+        btn.classList.add('bg-primary', 'text-white', 'border-primary');
+        btn.classList.remove('bg-white', 'text-on-surface', 'border-outline-variant');
+        document.getElementById(`form-${field}`).value = value;
+    }
+
+    // Render HTML components dynamically
+    function renderMissingFieldsForm(missingFields) {
+        let formHTML = `
+            <div class="bg-surface-container-low border border-primary/20 rounded-2xl p-md my-md shadow-md animate-message max-w-sm">
+                <h4 class="font-headline-sm text-primary font-bold mb-xs flex items-center gap-xs text-sm">
+                    <span class="material-symbols-outlined text-[18px]">assignment_turned_in</span>
+                    Additional Info Required
+                </h4>
+                <p class="text-[11px] text-on-surface-variant mb-sm">Please provide these details to check your eligibility.</p>
+                <form id="missing-fields-form" class="space-y-sm" onsubmit="handleMissingFieldsSubmit(event)">
+        `;
+        
+        missingFields.forEach(field => {
+            if (field === 'age') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-age">Your Age (Years)</label>
+                        <input type="number" id="form-age" required min="1" max="120" class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md" placeholder="e.g., 22">
+                    </div>
+                `;
+            } else if (field === 'gender') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-gender">Gender</label>
+                        <select id="form-gender" required class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md">
+                            <option value="" disabled selected>Select gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Transgender">Transgender / Other</option>
+                            <option value="Prefer not to say">Prefer not to say / All</option>
+                        </select>
+                    </div>
+                `;
+            } else if (field === 'state') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-state">Beneficiary State</label>
+                        <select id="form-state" required class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md">
+                            <option value="" disabled selected>Select your state</option>
+                            <option value="All States">All States / Central Only</option>
+                            <option value="Maharashtra">Maharashtra</option>
+                            <option value="Gujarat">Gujarat</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Uttar Pradesh">Uttar Pradesh</option>
+                            <option value="Rajasthan">Rajasthan</option>
+                            <option value="Madhya Pradesh">Madhya Pradesh</option>
+                            <option value="Delhi">Delhi</option>
+                            <option value="West Bengal">West Bengal</option>
+                            <option value="Bihar">Bihar</option>
+                            <option value="Kerala">Kerala</option>
+                            <option value="Punjab">Punjab</option>
+                            <option value="Haryana">Haryana</option>
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Telangana">Telangana</option>
+                        </select>
+                    </div>
+                `;
+            } else if (field === 'category') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-category">Caste / Social Category</label>
+                        <select id="form-category" required class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md">
+                            <option value="" disabled selected>Select caste category</option>
+                            <option value="General">General (Unreserved)</option>
+                            <option value="OBC">OBC (Other Backward Classes)</option>
+                            <option value="SC">SC (Scheduled Caste)</option>
+                            <option value="ST">ST (Scheduled Tribe)</option>
+                            <option value="EWS">EWS (Economically Weaker Section)</option>
+                            <option value="Minority">Minority Communities</option>
+                            <option value="Others">Others / All Categories</option>
+                        </select>
+                    </div>
+                `;
+            } else if (field === 'annual_family_income') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-annual_family_income">Annual Family Income (₹)</label>
+                        <input type="number" id="form-annual_family_income" required min="0" class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md" placeholder="e.g., 450000">
+                    </div>
+                `;
+            } else if (field === 'class12_percentage') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-class12_percentage">Class 12th Marks (%)</label>
+                        <input type="number" id="form-class12_percentage" required min="0" max="100" step="0.1" class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md" placeholder="e.g., 78.5">
+                    </div>
+                `;
+            } else if (field === 'class10_percentage') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-class10_percentage">Class 10th Marks (%)</label>
+                        <input type="number" id="form-class10_percentage" required min="0" max="100" step="0.1" class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md" placeholder="e.g., 82.3">
+                    </div>
+                `;
+            } else if (field === 'occupation') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-occupation">Occupation</label>
+                        <select id="form-occupation" required class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md">
+                            <option value="" disabled selected>Select occupation</option>
+                            <option value="student">Student</option>
+                            <option value="farmer">Farmer</option>
+                            <option value="self-employed">Self Employed</option>
+                            <option value="unemployed">Unemployed</option>
+                            <option value="others">Others</option>
+                        </select>
+                    </div>
+                `;
+            } else if (field === 'education') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-education">Education Level</label>
+                        <select id="form-education" required class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md">
+                            <option value="" disabled selected>Select education</option>
+                            <option value="10th pass">10th Pass</option>
+                            <option value="12th pass">12th Pass</option>
+                            <option value="graduate">Graduate</option>
+                            <option value="postgraduate">Postgraduate</option>
+                        </select>
+                    </div>
+                `;
+            } else if (field === 'disability_status') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs">Disability Status</label>
+                        <div class="flex gap-sm">
+                            <button type="button" onclick="selectStatusCard(this, 'disability_status', 'yes')" class="flex-1 py-xs border border-outline-variant rounded-lg text-xs font-label-md bg-white hover:border-primary transition-all">Yes</button>
+                            <button type="button" onclick="selectStatusCard(this, 'disability_status', 'no')" class="flex-1 py-xs border border-outline-variant rounded-lg text-xs font-label-md bg-white hover:border-primary transition-all">No</button>
+                        </div>
+                        <input type="hidden" id="form-disability_status" required>
+                    </div>
+                `;
+            } else if (field === 'minority_status') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs">Minority Status</label>
+                        <div class="flex gap-sm">
+                            <button type="button" onclick="selectStatusCard(this, 'minority_status', 'yes')" class="flex-1 py-xs border border-outline-variant rounded-lg text-xs font-label-md bg-white hover:border-primary transition-all">Yes</button>
+                            <button type="button" onclick="selectStatusCard(this, 'minority_status', 'no')" class="flex-1 py-xs border border-outline-variant rounded-lg text-xs font-label-md bg-white hover:border-primary transition-all">No</button>
+                        </div>
+                        <input type="hidden" id="form-minority_status" required>
+                    </div>
+                `;
+            } else if (field === 'farmer_status') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs">Are you a Farmer?</label>
+                        <div class="flex gap-sm">
+                            <button type="button" onclick="selectStatusCard(this, 'farmer_status', 'yes')" class="flex-1 py-xs border border-outline-variant rounded-lg text-xs font-label-md bg-white hover:border-primary transition-all">Yes</button>
+                            <button type="button" onclick="selectStatusCard(this, 'farmer_status', 'no')" class="flex-1 py-xs border border-outline-variant rounded-lg text-xs font-label-md bg-white hover:border-primary transition-all">No</button>
+                        </div>
+                        <input type="hidden" id="form-farmer_status" required>
+                    </div>
+                `;
+            } else if (field === 'labour_registration') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs">Labour Registration Status</label>
+                        <div class="flex gap-sm">
+                            <button type="button" onclick="selectStatusCard(this, 'labour_registration', 'yes')" class="flex-1 py-xs border border-outline-variant rounded-lg text-xs font-label-md bg-white hover:border-primary transition-all">Yes</button>
+                            <button type="button" onclick="selectStatusCard(this, 'labour_registration', 'no')" class="flex-1 py-xs border border-outline-variant rounded-lg text-xs font-label-md bg-white hover:border-primary transition-all">No</button>
+                        </div>
+                        <input type="hidden" id="form-labour_registration" required>
+                    </div>
+                `;
+            } else if (field === 'marital_status') {
+                formHTML += `
+                    <div>
+                        <label class="block text-[9px] font-extrabold text-primary uppercase mb-xs" for="form-marital_status">Marital Status</label>
+                        <select id="form-marital_status" required class="w-full bg-white border border-outline-variant rounded-lg py-xs px-sm focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-xs font-body-md">
+                            <option value="" disabled selected>Select status</option>
+                            <option value="single">Single</option>
+                            <option value="married">Married</option>
+                            <option value="widowed">Widowed</option>
+                            <option value="divorced">Divorced</option>
+                        </select>
+                    </div>
+                `;
+            }
+        });
+        
+        formHTML += `
+                    <button type="submit" class="w-full bg-primary text-white py-xs px-sm rounded-lg text-xs font-label-md hover:bg-primary-container transition-all shadow-md active:scale-98 mt-sm">
+                        Submit Details
+                    </button>
+                </form>
+            </div>
+        `;
+        return formHTML;
+    }
+
+    window.handleMissingFieldsSubmit = async function(event) {
+        event.preventDefault();
+        
+        const form = event.target;
+        const submitBtn = form.querySelector('button[type="submit"]');
+        submitBtn.disabled = true;
+        submitBtn.innerText = 'Submitting...';
+        
+        if (!userProfile) userProfile = {};
+        
+        if (document.getElementById('form-gender')) {
+            userProfile.gender = document.getElementById('form-gender').value;
+        }
+        if (document.getElementById('form-state')) {
+            userProfile.state = document.getElementById('form-state').value;
+        }
+        if (document.getElementById('form-category')) {
+            const casteVal = document.getElementById('form-category').value;
+            userProfile.category = casteVal; // For backend validation
+            userProfile.caste = casteVal;    // For header profile name display
+        }
+        
+        if (document.getElementById('form-age')) {
+            userProfile.age = parseInt(document.getElementById('form-age').value);
+        }
+        if (document.getElementById('form-annual_family_income')) {
+            userProfile.annual_family_income = parseFloat(document.getElementById('form-annual_family_income').value);
+        }
+        if (document.getElementById('form-class12_percentage')) {
+            userProfile.class12_percentage = parseFloat(document.getElementById('form-class12_percentage').value);
+        }
+        if (document.getElementById('form-class10_percentage')) {
+            userProfile.class10_percentage = parseFloat(document.getElementById('form-class10_percentage').value);
+        }
+        if (document.getElementById('form-occupation')) {
+            userProfile.occupation = document.getElementById('form-occupation').value;
+        }
+        if (document.getElementById('form-education')) {
+            userProfile.education = document.getElementById('form-education').value;
+        }
+        if (document.getElementById('form-disability_status')) {
+            userProfile.disability_status = document.getElementById('form-disability_status').value;
+        }
+        if (document.getElementById('form-minority_status')) {
+            userProfile.minority_status = document.getElementById('form-minority_status').value;
+        }
+        if (document.getElementById('form-farmer_status')) {
+            userProfile.farmer_status = document.getElementById('form-farmer_status').value;
+        }
+        if (document.getElementById('form-labour_registration')) {
+            userProfile.labour_registration = document.getElementById('form-labour_registration').value;
+        }
+        if (document.getElementById('form-marital_status')) {
+            userProfile.marital_status = document.getElementById('form-marital_status').value;
+        }
+        
+        localStorage.setItem('user_profile', JSON.stringify(userProfile));
+        setupProfileUI();
+        
+        const parentDiv = form.parentElement;
+        parentDiv.innerHTML = `
+            <div class="flex items-center gap-xs text-primary py-xs">
+                <span class="material-symbols-outlined text-[16px] text-green-600">check_circle</span>
+                <span class="text-[11px] font-bold">Details submitted. Checking eligibility...</span>
+            </div>
+        `;
+        
+        showTypingIndicator();
+        toggleInputs(true);
+        
+        // Sync the updated profile to the backend database session first
+        try {
+            await fetch(`${API_BASE}/api/session/${sessionId}/profile`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(userProfile)
+            });
+        } catch (syncErr) {
+            console.error("Error syncing profile to database:", syncErr);
+        }
+        
+        try {
+            const res = await fetch(`${API_BASE}/api/recommendations`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    user_message: lastUserQuery || "Re-evaluating eligibility",
+                    session_id: sessionId,
+                    top_k: 3
+                })
+            });
+            
+            if (!res.ok) throw new Error('Recommendations API returned error');
+            const data = await res.json();
+            
+            userProfile = data.updated_profile;
+            setupProfileUI();
+            
+            const citations = [];
+            if (data.eligible_schemes) {
+                data.eligible_schemes.forEach(sch => {
+                    citations.push({
+                        scheme_name: sch.scheme_name,
+                        section: sch.section,
+                        source_url: sch.source_url
+                    });
+                });
+            }
+            
+            removeTypingIndicator();
+            toggleInputs(false);
+            addMessage('ai', data.explanation, data.eligible_schemes, citations, data.missing_fields);
+            
+        } catch (error) {
+            console.error(error);
+            removeTypingIndicator();
+            toggleInputs(false);
+            addMessage('ai', 'An error occurred while re-evaluating eligibility. Please try again.');
+        }
+    }
+
+    function renderCitationsHTML(citations) {
+        const unique = [];
+        const seen = new Set();
+        for (const cit of citations) {
+            const key = `${cit.scheme_name}-${cit.section}`;
+            if (!seen.has(key)) {
+                seen.add(key);
+                unique.push(cit);
+            }
+        }
+        
+        let html = `
+            <div class="mt-sm mb-md px-md">
+                <p class="text-[10px] font-extrabold text-outline uppercase tracking-wider mb-2 flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1">verified</span> Verified Sources
+                </p>
+                <div class="flex flex-wrap gap-xs">
+        `;
+        for (const cit of unique) {
+            html += `
+                <a href="${cit.source_url}" target="_blank" class="inline-flex items-center gap-xs bg-surface-container-high hover:bg-outline-variant border border-outline-variant rounded-full px-sm py-1 text-[11px] text-on-surface-variant hover:text-primary transition-all duration-300">
+                    <span class="font-bold">${escapeHTML(cit.scheme_name)}</span>
+                    <span class="text-outline">(${escapeHTML(cit.section)})</span>
+                    <span class="material-symbols-outlined text-[10px]">open_in_new</span>
+                </a>
+            `;
+        }
+        html += `
+                </div>
+            </div>
+        `;
+        return html;
+    }
+
+    function renderBentoHTML(schemes) {
+        let html = `
+            <div class="bento-grid mt-lg">
+        `;
+        
+        const matchColors = [
+            'bg-tertiary-fixed text-on-tertiary-fixed',
+            'bg-secondary-fixed text-on-secondary-fixed',
+            'bg-surface-container-highest text-on-surface-variant'
+        ];
+        
+        schemes.forEach((sch, index) => {
+            const badgeColor = matchColors[Math.min(index, matchColors.length - 1)];
+            const finalPct = sch.scores ? sch.scores.final_score : getMatchPercentage(sch.rerank_score);
+            const elPct = sch.scores ? sch.scores.eligibility_score : null;
+            
+            let badgeText = `${finalPct}% Match`;
+            if (elPct !== null) {
+                badgeText = `${finalPct}% Match • ${elPct}% Eligible`;
+            }
+            
+            let keyBenefit = "Click to inspect scheme eligibility and detail steps.";
+            if (sch.content) {
+                const lines = sch.content.split('\n');
+                const benefitLine = lines.find(l => l.toLowerCase().includes('benefit') || l.toLowerCase().includes('key') || l.toLowerCase().includes('subsidy') || l.toLowerCase().includes('assistance'));
+                if (benefitLine) {
+                    keyBenefit = benefitLine.replace(/^[\*\s#-]+/g, '').substring(0, 100);
+                } else {
+                    keyBenefit = sch.content.replace(/^[\*\s#-]+/g, '').substring(0, 80) + '...';
+                }
+            let docsHTML = '';
+            if (sch.documents_required) {
+                const docsList = sch.documents_required.split('\n')
+                    .map(d => d.replace(/^\s*[\d\.\*-]+\s*/, '').trim())
+                    .filter(d => d.length > 0);
+                if (docsList.length > 0) {
+                    const displayedDocs = docsList.slice(0, 3);
+                    const remaining = docsList.length - displayedDocs.length;
+                    docsHTML = `
+                        <div class="mt-xs mb-sm">
+                            <p class="text-[9px] font-extrabold text-secondary uppercase tracking-wider mb-xs">Required Documents</p>
+                            <ul class="space-y-[2px]">
+                                ${displayedDocs.map(d => `<li class="text-[10px] text-on-surface-variant line-clamp-1 flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-secondary-container flex-shrink-0"></span> ${escapeHTML(d)}</li>`).join('')}
+                                ${remaining > 0 ? `<li class="text-[9px] text-primary font-bold mt-[2px]">+ ${remaining} more documents</li>` : ''}
+                            </ul>
+                        </div>
+                    `;
+                }
+            }
+            
+            const safeScheme = JSON.stringify(sch).replace(/'/g, "\\'").replace(/"/g, '&quot;');
+            
+            html += `
+                <div onclick="openSchemeDetails('${safeScheme}')" 
+                     onmouseenter="showSchemeTooltip(event, '${safeScheme}')"
+                     onmouseleave="hideSchemeTooltip()"
+                     onmousemove="moveSchemeTooltip(event)"
+                     class="bg-white border border-outline-variant rounded-xl p-md flex flex-col h-full hover:shadow-lg hover:border-primary transition-all group cursor-pointer animate-message" 
+                     style="animation-delay: ${index * 0.1}s">
+                    <div class="flex justify-between items-start mb-sm">
+                        <span class="${badgeColor} text-[10px] font-extrabold uppercase px-sm py-xs rounded">${badgeText}</span>
+                        <span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">arrow_outward</span>
+                    </div>
+                    <h3 class="font-headline-sm text-headline-sm text-primary mb-xs font-bold leading-snug line-clamp-2">${escapeHTML(sch.scheme_name)}</h3>
+                    <p class="text-xs text-on-surface-variant font-medium mb-md">${escapeHTML(sch.section)}</p>
+                    ${docsHTML}
+                    <div class="bg-surface-container-low rounded-lg p-sm mt-auto group-hover:bg-primary-fixed transition-colors">
+                        <p class="text-[10px] font-extrabold text-primary uppercase mb-1 tracking-wider">Key Context</p>
+                        <p class="font-body-sm text-on-surface line-clamp-2">${escapeHTML(keyBenefit)}</p>
+                    </div>
+                </div>
+            `;
+        });
+        
+        html += `
+            </div>
+        `;
+        return html;
+    }
+
+    // Modal Details functions
+    window.openSchemeDetails = function(schStr) {
+        try {
+            const sch = JSON.parse(schStr.replace(/&quot;/g, '"'));
+            const modal = document.getElementById('details-modal');
+            const title = document.getElementById('details-title');
+            const section = document.getElementById('details-section');
+            const content = document.getElementById('details-content');
+            const link = document.getElementById('details-link');
+            
+            title.innerText = sch.scheme_name;
+            section.innerText = sch.section;
+            content.innerHTML = formatMarkdown(sch.content);
+            
+            const sourceUrl = sch.source_url || (sch.metadata && sch.metadata.source_url) || 'https://www.myscheme.gov.in/';
+            link.href = sourceUrl;
+            
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        } catch (e) {
+            console.error('Failed to parse scheme details payload', e);
+        }
+    }
+
+    window.closeSchemeDetails = function() {
+        const modal = document.getElementById('details-modal');
+        modal.classList.add('hidden');
+        document.body.style.overflow = '';
+    }
+
+    // Markdown simple formatter
+    function formatMarkdown(text) {
+        let html = escapeHTML(text);
+        
+        // Headers ### and ##
+        html = html.replace(/^### (.*$)/gim, '<h4 class="font-headline-sm text-primary font-bold mt-md mb-xs">$1</h4>');
+        html = html.replace(/^## (.*$)/gim, '<h3 class="font-headline-md text-primary font-bold mt-lg mb-sm">$1</h3>');
+        
+        // Bold **
+        html = html.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+        
+        // Unordered lists
+        html = html.replace(/^\s*-\s+(.*$)/gim, '<li class="ml-md list-disc text-body-sm font-body-sm mt-xs">$1</li>');
+        
+        // Wrap adjacent list items into single <ul>
+        const lines = html.split('\n');
+        let inList = false;
+        for (let i = 0; i < lines.length; i++) {
+            if (lines[i].trim().startsWith('<li')) {
+                if (!inList) {
+                    lines[i] = '<ul class="space-y-xs my-sm">' + lines[i];
+                    inList = true;
+                }
+            } else {
+                if (inList) {
+                    lines[i - 1] = lines[i - 1] + '</ul>';
+                    inList = false;
+                }
+            }
+        }
+        if (inList) {
+            lines[lines.length - 1] = lines[lines.length - 1] + '</ul>';
+        }
+        html = lines.join('\n');
+        
+        // Linebreaks
+        html = html.replace(/\n\n/g, '</p><p class="font-body-md mt-sm">');
+        html = html.replace(/\n/g, '<br>');
+        
+        return `<p class="font-body-md">${html}</p>`;
+    }
+
+    // Helpers
+    function escapeHTML(str) {
+        if (!str) return '';
+        return str.replace(/&/g, '&amp;')
+                  .replace(/</g, '&lt;')
+                  .replace(/>/g, '&gt;')
+                  .replace(/"/g, '&quot;')
+                  .replace(/'/g, '&#39;');
+    }
+
+    function getCurrentTime() {
+        const now = new Date();
+        let hours = now.getHours();
+        let minutes = now.getMinutes();
+        const ampm = hours >= 12 ? 'PM' : 'AM';
+        hours = hours % 12;
+        hours = hours ? hours : 12;
+        minutes = minutes < 10 ? '0' + minutes : minutes;
+        return hours + ':' + minutes + ' ' + ampm;
+    }
+
+    // Hide/Show sidebar on mobile (Conceptual)
+    const menuBtn = document.querySelector('header button.md\\:hidden');
+    const sidebar = document.querySelector('aside');
+    menuBtn?.addEventListener('click', () => {
+        sidebar.classList.toggle('hidden');
+        sidebar.classList.toggle('flex');
+        sidebar.classList.toggle('fixed');
+        sidebar.classList.toggle('inset-0');
+    });
+
+    // Dynamic Hover Tooltip Creation & Logic
+    const tooltipEl = document.createElement('div');
+    tooltipEl.id = 'hover-tooltip';
+    tooltipEl.className = 'fixed hidden z-[9999] max-w-[320px] w-full pointer-events-none bg-white/95 backdrop-blur-md border border-outline-variant rounded-2xl shadow-2xl p-md transition-all duration-200 opacity-0 flex flex-col max-h-[260px] overflow-hidden';
+    tooltipEl.innerHTML = `
+        <div class="text-[9px] font-extrabold text-primary uppercase tracking-wider mb-xs border-b border-outline-variant pb-xs flex items-center gap-xs">
+            <span class="material-symbols-outlined text-[12px]">visibility</span>
+            Scheme Detail Preview
+        </div>
+        <div id="hover-tooltip-content" class="text-[11px] text-on-surface-variant font-body-sm leading-relaxed overflow-y-auto chat-scrollbar pr-xs mt-xs">
+        </div>
+    `;
+    document.body.appendChild(tooltipEl);
+
+    window.showSchemeTooltip = function(event, schStr) {
+        try {
+            const sch = JSON.parse(schStr.replace(/&quot;/g, '"'));
+            const tooltip = document.getElementById('hover-tooltip');
+            const content = document.getElementById('hover-tooltip-content');
+            if (!tooltip || !content) return;
+            
+            content.innerHTML = formatMarkdown(sch.content);
+            
+            tooltip.classList.remove('hidden');
+            setTimeout(() => {
+                tooltip.style.opacity = '1';
+            }, 10);
+            
+            moveSchemeTooltip(event);
+        } catch (e) {
+            console.error("Error showing tooltip:", e);
+        }
+    };
+    
+    window.moveSchemeTooltip = function(event) {
+        const tooltip = document.getElementById('hover-tooltip');
+        if (!tooltip || tooltip.classList.contains('hidden')) return;
+        
+        const tooltipWidth = tooltip.offsetWidth || 320;
+        const tooltipHeight = tooltip.offsetHeight || 200;
+        const padding = 15;
+        
+        let x = event.clientX + padding;
+        let y = event.clientY + padding;
+        
+        if (x + tooltipWidth > window.innerWidth) {
+            x = event.clientX - tooltipWidth - padding;
+        }
+        if (y + tooltipHeight > window.innerHeight) {
+            y = event.clientY - tooltipHeight - padding;
+        }
+        
+        x = Math.max(padding, x);
+        y = Math.max(padding, y);
+        
+        tooltip.style.left = `${x}px`;
+        tooltip.style.top = `${y}px`;
+    };
+    
+    window.hideSchemeTooltip = function() {
+        const tooltip = document.getElementById('hover-tooltip');
+        if (tooltip) {
+            tooltip.style.opacity = '0';
+            tooltip.classList.add('hidden');
+        }
+    };
+</script>
+</body></html>

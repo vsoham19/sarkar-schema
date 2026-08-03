@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/", "destination": "/frontend/code.html" },
+    { "source": "/chatbot", "destination": "/frontend/chatbot.html" },
+    { "source": "/(.*)", "destination": "/frontend/$1" }
+  ]
+}
