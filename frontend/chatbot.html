@@ -448,7 +448,11 @@
 <script>
     // Configuration
     const API_BASE = localStorage.getItem('API_BASE') || (
-        window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' 
+        window.location.hostname === 'localhost' || 
+        window.location.hostname === '127.0.0.1' || 
+        window.location.hostname === '' ||
+        window.location.protocol === 'file:' ||
+        !window.location.hostname.includes('.')
             ? 'http://localhost:8000' 
             : 'https://sarkar-schema-backend.onrender.com'
     );
